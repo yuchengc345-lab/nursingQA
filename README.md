@@ -71,6 +71,19 @@ Response:
 }
 ```
 
+## 一鍵啟動（推薦）
+```bash
+cd /workspace/nursingQA
+npm run dev
+```
+
+這個指令會自動：
+- 檢查並建立 `backend/.env`、`frontend/.env`（若不存在）
+- 安裝 backend/frontend 依賴（若 `node_modules` 不存在）
+- 同時啟動 backend + frontend
+
+按 `Ctrl + C` 會同時關閉兩個服務。
+
 ## Backend 啟動
 ```bash
 cd backend
